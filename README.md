@@ -29,7 +29,7 @@ On a free ElevenCreative account you can still use B: Claude writes the story an
 On 26 December 2026, ElevenLabs said [Kling 4.5 Preview](https://elevenlabs.io/video/kling-45-preview) wasn't available to users in the United States. Check that page if you're there.
 
 ## Start
-**1. Connect ElevenLabs** (for A; skip it for B). In Claude, open Customize, then Connectors, then **Add custom connector**. Name it `ElevenCreative`, paste the address below, and sign in. Leave Image & Video Generation allowed.
+**1. Connect ElevenLabs** (for A; skip it for B). In Claude, open Customize, then Connectors, then **Add custom connector**. Name it `ElevenLabs`, paste the address below, and sign in. Leave Image & Video Generation allowed.
 ```
 https://api.elevenlabs.io/v1/mcp-creative
 ```

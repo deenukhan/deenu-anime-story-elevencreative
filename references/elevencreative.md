@@ -5,7 +5,7 @@ Checked on 26 December 2026 against ElevenLabs' own pages and the connector's ow
 ## Connect it to Claude
 1. In Claude, open **Customize**, then **Connectors** (in some versions: Settings, then Connectors).
 2. Choose **Add custom connector**.
-3. Name: `ElevenCreative`. Address: `https://api.elevenlabs.io/v1/mcp-creative`
+3. Name: `ElevenLabs`. Address: `https://api.elevenlabs.io/v1/mcp-creative`
 4. Sign in with the ElevenLabs account, choose the workspace, leave **Image & Video Generation** allowed, and authorize. No key is needed.
 5. Start a new session, so the tools load.
 
